@@ -112,6 +112,17 @@ export default async function BlogArticlePage({ params }: Props) {
           </section>
         </aside>
       </div>
-    </article>
+    <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "BlogPosting", headline: post.title, description: post.description, mainEntityOfPage: "https://www.jeddahfullrepair.com/blog/" + slug },
+            { "@type": "BreadcrumbList", itemListElement: [
+              { "@type": "ListItem", position: 1, name: "الرئيسية", item: "https://www.jeddahfullrepair.com/" },
+              { "@type": "ListItem", position: 2, name: "المدونة", item: "https://www.jeddahfullrepair.com/blog" },
+              { "@type": "ListItem", position: 3, name: post.title, item: "https://www.jeddahfullrepair.com/blog/" + slug }
+            ] }
+          ]
+        }).replace(/</g, '\\u003c') }} />
+      </article>
   );
 }
