@@ -94,6 +94,15 @@ export default function LeakDetectionServicePage() {
             </a>
           </div>
         </AnimateIn>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">اذكر مكان آثار الرطوبة وتاريخ ظهورها، وهل ترتبط باستخدام الحمام أو بنزول المطر. اسأل إن كان عرض السعر يشمل التقرير والإصلاح أم الكشف فقط.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/tiling">تركيب البلاط بجدة</a>
+            <a className="underline underline-offset-4" href="/services/electricity">صيانة الكهرباء بجدة</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.jeddahfullrepair.com/"},{"@type":"ListItem","position":2,"name":"كشف تسربات المياه بجدة","item":"https://www.jeddahfullrepair.com/services/leak-detection"}]},{"@type":"Service","name":"كشف تسربات المياه بجدة","url":"https://www.jeddahfullrepair.com/services/leak-detection","areaServed":"جدة"}]}) }} />
       </main>
     </article>
   );

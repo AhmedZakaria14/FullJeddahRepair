@@ -95,6 +95,15 @@ export default function PlumbingServicePage() {
             </a>
           </div>
         </AnimateIn>
+      <section dir="rtl" className="mx-auto max-w-4xl px-5 py-8 text-right">
+          <h2 className="mb-3 text-xl font-bold">ما المعلومات المطلوبة لتقدير التكلفة؟</h2>
+          <p className="leading-8">وضّح هل المشكلة في التغذية أم الصرف، وهل تخص قطعة واحدة أو أكثر. اذكر نوع الخلاط أو الأدوات الصحية عند طلب تكلفة الاستبدال.</p>
+          <nav aria-label="خدمات مرتبطة" className="mt-4 flex flex-wrap gap-4">
+            <a className="underline underline-offset-4" href="/services/leak-detection">كشف تسربات المياه بجدة</a>
+            <a className="underline underline-offset-4" href="/services/tiling">تركيب البلاط بجدة</a>
+          </nav>
+        </section>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context":"https://schema.org","@graph":[{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://www.jeddahfullrepair.com/"},{"@type":"ListItem","position":2,"name":"صيانة السباكة بجدة","item":"https://www.jeddahfullrepair.com/services/plumbing"}]},{"@type":"Service","name":"صيانة السباكة بجدة","url":"https://www.jeddahfullrepair.com/services/plumbing","areaServed":"جدة"}]}) }} />
       </main>
     </article>
   );
